@@ -1,0 +1,16 @@
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.AssemblyInfoInputs.cache
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.AssemblyInfo.cs
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\bin\Debug\net10.0\OOP02 Assignment.exe
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\bin\Debug\net10.0\OOP02 Assignment.deps.json
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\bin\Debug\net10.0\OOP02 Assignment.runtimeconfig.json
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\bin\Debug\net10.0\OOP02 Assignment.runtimeconfig.dev.json
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\bin\Debug\net10.0\OOP02 Assignment.dll
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\bin\Debug\net10.0\OOP02 Assignment.pdb
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.dll
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\refint\OOP02 Assignment.dll
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.pdb
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 Assignment.genruntimeconfig.cache
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\ref\OOP02 Assignment.dll
+C:\Users\Ahmed Emad\source\repos\OOP02 Assignment\OOP02 Assignment\obj\Debug\net10.0\OOP02 As.099A2B4E.Up2Date
